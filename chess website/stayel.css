@@ -1,0 +1,30 @@
+*{
+    padding:0 ;
+    margin: 0;
+
+}
+
+body{
+    text-align:center;
+    font-family:Arial;
+}
+
+
+#board{
+    display: flex;
+    width: 480px;
+    height: 480px;
+    margin: auto;
+    display:grid;
+    grid-template-rows:repeat(8,1fr);
+    grid-template-columns:repeat(8,1fr) ;
+   
+}
+
+.square_black{background-color: #b58863;border-color: black;}
+
+.square_white{background-color: #f0d9b5;border-color: black;}
+
+h1{color: green;}
+
+.highlight-red {background-color: #D2694E}
